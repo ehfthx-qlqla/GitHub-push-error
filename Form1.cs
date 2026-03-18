@@ -11,5 +11,10 @@ namespace 깃허브_푸시_오류
         {
 
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
