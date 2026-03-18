@@ -6,5 +6,10 @@ namespace 깃허브_푸시_오류
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
